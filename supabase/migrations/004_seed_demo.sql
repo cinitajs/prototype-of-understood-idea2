@@ -1,0 +1,18 @@
+-- ==============================================================================
+-- UNDERSTOOD Educational SaaS Platform — Safe Isolated Demo Seed (Supabase)
+-- ==============================================================================
+-- NOTE: For Supabase Auth users, create demo users via Supabase Auth Admin API
+-- or the `/api/demo/seed` endpoint (which uses SUPABASE_SERVICE_ROLE_KEY on server),
+-- or run this after creating the demo auth accounts. All demo rows carry is_demo = TRUE
+-- so they are clearly identifiable and isolated from real student/teacher accounts.
+--
+-- Demo Accounts (when seeded):
+--   Teacher: demo.teacher@understood.edu / DemoPass123!
+--   Student 1: demo.amina@understood.edu / DemoPass123!
+--   Student 2: demo.youssef@understood.edu / DemoPass123!
+--   Student 3: demo.sara@understood.edu / DemoPass123!
+--
+-- Tip: Call POST /api/admin/seed-demo with your configured Supabase Service Role Key
+-- or run `node scripts/seed-supabase.mjs` to create the Supabase Auth demo accounts
+-- and populate all tables automatically.
+SELECT 'Use POST /api/seed-demo or scripts/seed-supabase.mjs to populate Supabase Auth + demo records safely.' AS info;
